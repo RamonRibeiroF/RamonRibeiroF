@@ -1,8 +1,8 @@
 # Olá, eu sou o Ramon 👋
 
-Analista de dados em consultoria de estratégia para o setor público. Trabalho com
-diagnóstico fiscal, políticas de educação e gestão de desempenho, transformando
-bases públicas em análises, indicadores e relatórios para tomada de decisão.
+Analista de dados em consultoria de estratégia, com projetos para clientes do setor
+público e privado. Trabalho com diagnóstico fiscal, políticas de educação e gestão de
+desempenho, transformando dados em análises, indicadores e relatórios para tomada de decisão.
 
 **Stack:** Python · SQL · Power BI · Databricks · scikit-learn · Streamlit
 
